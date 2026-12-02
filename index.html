@@ -1,101 +1,62 @@
-
-<canvas id="myChart"></canvas>
-
-<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
-<script>
-const labels = ['8:00','8:05','8:10','8:15','8:20','8:25','8:30','8:35'];
-
-const data = {
-  labels,
-  datasets: [
-    {
-      label: 'Einstein Bagel',
-      data: ['6','5','4'],
-      borderColor: 'yellow',
-      borderWidth: 2,
-      pointRadius: 0,
-      tension: 0.3
-    },
-    {
-      label: 'Dunkin',
-      data: ['16','14','11','15','11','10'],
-      borderColor: 'orange',
-      borderWidth: 2,
-      pointRadius: 0,
-      tension: 0.3
-    },
-    {
-      label: 'Panera',
-      data: [13,14,13,12],
-      borderColor: 'green',
-      borderWidth: 2,
-      pointRadius: 0,
-      tension: 0.3
+<!DOCTYPE html!?>
+<head>
+  <title>Living on the Dance Floor, a Dance Mom's Legacy</title> 
+  <meta charset = "UTF-8"> 
+  <meta name= "viewport" content ="width=device-width, initial-scale=1.0">
+  <script scr="https://cdn.jsdelivr.net/npm/chart.js@4"></script>
+  <style>
+    .chart-container{
+      width: 90%;
+      max-width: 800px
+        margin: 30px auto;
     }
-  ]
-};
+<style>
+  </head>  
+<body> 
+  <h1 style="text-align:center;">Living on the Dance Floor, a Dance Mom's Legacy</h1>
+  <p style="text-align:center;"> Here is my DIDA 345 project on the Dance Mom's Legacy. </p>
+<div style="text-align:center;" class="image">
+    <div style="min-height:589px" id="datawrapper-vis-uqSgy"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/uqSgy/embed.js" charset="utf-8" data-target="#datawrapper-vis-uqSgy"></script><noscript><img src="https://datawrapper.dwcdn.net/uqSgy/full.png" alt="National Group Dances by Genre (Column Chart)" /></noscript></div>
+ 
+</div>  
+    <div class= "chart-container">
+    <canvas id=chart></canvas>
+    </div>
+    <script>
+    const ctx=document.getElementById("chart");
+    new Chart(ctx,{
+              type: "line",
+              data: {
+              labels: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+              datasets:[{
+      label: "Coffee Spending",
+        data:[6.00, 12.00, 12.00, 18.00, 18.00],
 
-const totalDuration = 10000;
-const maxPoints = Math.max(...data.datasets.map(ds => ds.data.length));
-const delayBetweenPoints = totalDuration / maxPoints;
-
-const previousY = (ctx) => {
-  if (ctx.index === 0) {
-    return ctx.chart.scales.y.getPixelForValue(0);
-  }
-
-  return ctx.chart
-    .getDatasetMeta(ctx.datasetIndex)
-    .data[ctx.index - 1]
-    .getProps(['y'], true).y;
-};
-
-const animation = {
-  x: {
-    type: 'number',
-    easing: 'linear',
-    duration: delayBetweenPoints,
-    from: NaN,
-    delay(ctx) {
-      if (ctx.type !== 'data' || ctx.xStarted) return 0;
-      ctx.xStarted = true;
-      return ctx.index * delayBetweenPoints;
-    }
-  },
-  y: {
-    type: 'number',
-    easing: 'linear',
-    duration: delayBetweenPoints,
-    from: previousY,
-    delay(ctx) {
-      if (ctx.type !== 'data' || ctx.yStarted) return 0;
-      ctx.yStarted = true;
-      return ctx.index * delayBetweenPoints;
-    }
-  }
-};
-
-new Chart(document.getElementById('myChart'), {
-  type: 'line',
-  data,
-  options: {
-    animation,
-    interaction: {
-      intersect: false
+        borderColor: "#FF0145",
+    backgroundColor: "#E3DCDC",
+    borderWidth:3,
+    fill: true,
+    tension: 0.35,
+    pointRadius: 4
+    pointBackgroundColor: "#FF0145",
+    }]
     },
-    plugins: {
-      legend: {
-        display: true
+    options:{
+      responsive: true,
+        maintainAspectRatio:true,
+
+    plugins:{
+      legend:{
+        display:true
       }
-    },
+    }, 
     scales: {
-      x: {
-        type: 'category'
-      },
       y: {
         beginAtZero: true
       }
     }
-  }
-});
-</script>
+    }
+    });
+    </script>
+</body>
+</html>
