@@ -4,81 +4,21 @@
   <title>Living on the Dance Floor, a Dance Mom's Legacy</title>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <script src="https://cdn.jsdelivr.net/npm/chart.js@4"></script>
-  <style>
-    .chart-container {
-      width: 90%;
-      max-width: 800px;
-      margin: 30px auto;
-    }
-  </style>
 </head>
 <body>
   <h1 style="text-align:center;">Living on the Dance Floor, a Dance Mom's Legacy</h1>
   <p style="text-align:center;">Here is my DIDA 345 project on the Dance Mom's Legacy.</p>
 
-  <div class="chart-container"><canvas id="genreChart"></canvas></div>
-  <div class="chart-container"><canvas id="soloChart"></canvas></div>
-  <div class="chart-container"><canvas id="winsChart"></canvas></div>
+  <div style="text-align:center;" class="image">
+    <div style="min-height:589px" id="datawrapper-vis-uqSgy"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/uqSgy/embed.js" charset="utf-8" data-target="#datawrapper-vis-uqSgy"></script><noscript><img src="https://datawrapper.dwcdn.net/uqSgy/full.png" alt="National Group Dances by Genre (Column Chart)" /></noscript></div>
+  </div>
 
-  <script>
-    // Chart 1: National group dances by genre (REPLACE the numbers)
-    new Chart(document.getElementById("genreChart"), {
-      type: "bar",
-      data: {
-        labels: ["Jazz", "Lyrical", "Contemporary", "Hip Hop", "Musical Theater"],
-        datasets: [{
-          label: "National Group Dances by Genre",
-          data: [5, 4, 3, 2, 1],
-          backgroundColor: "#FF0145"
-        }]
-      },
-      options: { responsive: true, scales: { y: { beginAtZero: true } } }
-    });
+  <div style="text-align:center;" class="image">
+    <div style="min-height:659px" id="datawrapper-vis-Tl61f"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/Tl61f/embed.js" charset="utf-8" data-target="#datawrapper-vis-Tl61f"></script><noscript><img src="https://datawrapper.dwcdn.net/Tl61f/full.png" alt="Maddie vs. Paige: Number of Solo's Given Per Season (Grouped column chart)" /></noscript></div>
+  </div>
 
-
-
-    
-    // Chart 2: Maddie vs. Paige solos per season (REPLACE the numbers)
-    new Chart(document.getElementById("soloChart"), {
-      type: "bar",
-      data: {
-        labels: ["Season 1", "Season 2", "Season 3", "Season 4", "Season 5", "Season 6"],
-        datasets: [
-          { label: "Maddie", data: [5, 6, 7, 5, 4, 3], backgroundColor: "#FF0145" },
-          { label: "Paige", data: [3, 4, 5, 6, 4, 2], backgroundColor: "#E3DCDC" }
-        ]
-      },
-      options: { responsive: true, scales: { y: { beginAtZero: true } } }
-    });
-
-
-    
-
-    // Chart 3: Maddie's solo wins, seasons 1-6 (REPLACE the numbers)
-    new Chart(document.getElementById("winsChart"), {
-      type: "line",
-      data: {
-        labels: ["Season 1", "Season 2", "Season 3", "Season 4", "Season 5", "Season 6"],
-        datasets: [{
-          label: "Maddie's Solo Wins",
-          data: [2, 3, 4, 3, 2, 1],
-          borderColor: "#FF0145",
-          backgroundColor: "#E3DCDC",
-          borderWidth: 3,
-          fill: true,
-          tension: 0.35,
-          pointRadius: 4,
-          pointBackgroundColor: "#FF0145"
-        }]
-      },
-      options: {
-        responsive: true,
-        maintainAspectRatio: true,
-        plugins: { legend: { display: true } },
-        scales: { y: { beginAtZero: true } }
-      }
-    });
-  </script>
+  <div style="text-align:center;" class="image">
+    <div style="min-height:462px" id="datawrapper-vis-WUgqw"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/WUgqw/embed.js" charset="utf-8" data-target="#datawrapper-vis-WUgqw"></script><noscript><img src="https://datawrapper.dwcdn.net/WUgqw/full.png" alt="Maddie's Solo Wins Across Seasons 1-6 (Line chart)" /></noscript></div>
+  </div>
 </body>
 </html>
